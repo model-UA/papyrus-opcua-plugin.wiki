@@ -1,5 +1,5 @@
 # Contributing
 
-- [Development Setup](setup.md)
-- [UML Profile](uml_profile.md)
-- [Companion Specifications](companion_specs.md)
+- [Development Setup](setup)
+- [UML Profile](uml_profile)
+- [Companion Specifications](companion_specs)
