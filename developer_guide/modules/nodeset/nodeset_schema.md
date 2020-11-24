@@ -1,4 +1,4 @@
-The at.ac.tuwien.auto.modelua.papyrus.opcua.nodeset provides the underlying classes for the transformation. The classes are based on [Opc.Ua.Types.xsd](https://github.com/OPCFoundation/UA-Nodeset/blob/v1.04/Schema/Opc.Ua.Types.xsd) and [UANodeSet.xsd](https://github.com/OPCFoundation/UA-Nodeset/blob/v1.04/Schema/UANodeSet.xsd). These files used as base for EMF Ecore genmodel files to generated Java Code.
+The generated classes are based on [Opc.Ua.Types.xsd](https://github.com/OPCFoundation/UA-Nodeset/blob/v1.04/Schema/Opc.Ua.Types.xsd) and [UANodeSet.xsd](https://github.com/OPCFoundation/UA-Nodeset/blob/v1.04/Schema/UANodeSet.xsd). These files used as base for EMF Ecore genmodel files to generated Java Code.
 
 # Updating NodeSet scheme
 

@@ -5,10 +5,10 @@ To setup the eclipse installation please checkout the [Development Setup](setup)
 - [NodeSet Schema](nodeset_schema)
 - [UML Profile](uml_profile)
 - [Companion Specifications](companion_specs)
-- [OPC UA <-> UML Transformation](transformation)
+- [OPC UA Graphical Notation Diagram](diagram)
 - [Papyrus code generator based Transformation](papyrus_code_generator_based_transformation)
 
 # Contributing
 - [Building](build)
 - [Contribution Guidelines](contribution_guidelines)
-- [CI && CT](ci_ct)
+- [CI & CT](ci_ct)
