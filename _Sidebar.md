@@ -2,7 +2,7 @@
 
  * [Developder Guide](developer_guide)
    * [Eclipse Setup](setup)
-   * [Buidl Process](build)
+   * [Build Process](build)
    * [Contribution Guidelines](contribution_guidelines)
    * [Continous Integration and Testing](ci_ct)
    * [Plugin Modules](modules)
