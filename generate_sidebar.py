@@ -59,8 +59,5 @@ if __name__ == "__main__":
     current_dir = os.getcwd()
     pages_dir = os.path.join(current_dir, "pages")
     siteMap = generate_sitemap(pages_dir)
-    writeSiteMap(siteMap, current_dir+"/_SideBar.md")
-    #page_tree = generate_pages_tree(current_dir)
-    #pprint(page_tree)
-    #print("------------------\n")
-    #sitemap = generate_sitemap(page_tree, page_tree["pages"])
+    writeSiteMap(siteMap, current_dir+"/_Sidebar.md")
+# end if
