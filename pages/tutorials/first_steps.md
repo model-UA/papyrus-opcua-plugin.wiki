@@ -11,23 +11,23 @@ As the tool does not automatically generate any namespaces it's better to create
 ## Start Modelling
 The first step which should be done is creating a namespace, this can be done by right clicking on the root element of your model in the Model Explorer. In the now opened context menu there is a entry NodeSet and in there is an entry Namespace. 
 
-![](img/create_namespace.png)
+![](pages/tutorials/img/create_namespace.png)
 
 After creating the namespace, the URI can be set inside the propoerties tab:
 
-![](img/set_namespace_URI.png)
+![](pages/tutorials/img/set_namespace_URI.png)
 
 The next step is to create a NodeSet Diagram by right clicking on the created namespace element inside the Model Explorer. In the context menu click on New Diagram and then on NodeSetDiagram.
 
-![](img/new_nodeset_diagram.png)
+![](pages/tutorials/img/new_nodeset_diagram.png)
 
 On the right side of the diagram the following palette is shown. It can be used to directly drag and drop new elements into the Diagram.
 
-![](img/palette.png)
+![](pages/tutorials/img/palette.png)
 
 Each Element can be configured in the Profile page inside the properties page. That a configuration of an UANode (UAObjectType, UAMethod,...) is valid at least the browseName and the NodeID need to be set.
 
-![](img/element_configuration.png)
+![](pages/tutorials/img/element_configuration.png)
 
 For creatign Rerferences between Elements click on the Reference entry in the palette and connect the desired diagram elements. In the Profile page inside the Properties Tab, the the direction of the Reference and the desired ReferenceType can selected. By clicking on the Button with the 3 dots all available ReferenceTypes can be browsed through, including namespace 0 and all imported Namespaces. 
 
@@ -47,7 +47,7 @@ On every save of the model a NodeSet file will be generated in the backgraound a
 
 If you want to directly export your diagram to a dedicated location this can be done via Export menu of Papyrus. Right click on an Element of your model inside the Model Explorer, under Export select Export NodeSet Informationmodel. 
 
-![](img/export_nodeset.png)
+![](pages/tutorials/img/export_nodeset.png)
 
 An export to this location can also be done automatically via the preferences. Go to Window --> Preferences and select the OPC UA page. First configure the Default Export directory and then check "Automatically generate a NodeSet file on save inside the default export directory". If the project folder shall be taken over also check "Create folder hierarchy of NodeSet file inside default export folder".  
 
