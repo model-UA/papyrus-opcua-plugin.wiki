@@ -4,7 +4,7 @@
 
 When creating a new Model select the Architecture Context OPC UA/Informationmodel:
 
-![](./img/create_opc_ua_model_architecture_context.png)
+![](pages/tutorials/img/create_opc_ua_model_architecture_context.png)
 
 As the tool does not automatically generate any namespaces it's better to create the Diagrams itself later. When clicking on finish, it may take a minute until the new model is initialized and the namespace 0 elements are loaded.
 
