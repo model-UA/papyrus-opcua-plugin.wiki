@@ -1,3 +1,3 @@
-# Buidl Process
+# Build Process
 
 TOOD: add documentation
