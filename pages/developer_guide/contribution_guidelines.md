@@ -1,3 +1,3 @@
 # Contribution Guidelines
 
-TOOD: add documentation
+TOOD: Come up with some guidelines and workflows
