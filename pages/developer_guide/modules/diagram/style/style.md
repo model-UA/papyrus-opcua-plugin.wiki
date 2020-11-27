@@ -1,3 +1,5 @@
 # Diagram style
 
-TODO: add wiki entry
+This module defines the style for the diagram, i.e. it makes the elements look like in the definition of the [graphical notation](https://link.springer.com/content/pdf/bbm%3A978-3-540-68899-0%2F1.pdf). 
+
+The main parts which get adapted are the [CSS of the diagram](style_css) and the arrow [decorators](style_decorators). 
