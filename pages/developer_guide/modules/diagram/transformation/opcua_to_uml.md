@@ -7,10 +7,10 @@ Transformation is done in the following order:
 2. [AliasTable](#aliastable)
 3. [Delete removed elements](#delete-removed-elements)
 4. [UATypes](#uatypes)
-5. [UAInstances](#uainstance)
+5. [UAInstances](#uainstances)
 6. [References between ReferencesTypes](#references-between-referencesTypes)
 7. [Remaining References](#remaining-references)
-8. [Set UML References to Elements](set-uml-references-to-elements)
+8. [Set UML References to Elements](#set-uml-references-to-elements)
 9. [Transform Role Permissions](#transform-role-rermissions)
 10. [Transform DataTypeDefinitions](#transform-datatypedefinitions) 
 
