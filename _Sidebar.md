@@ -19,7 +19,7 @@
        * [Updating NodeSet scheme](nodeset_schema)
      * [Preferences](preferences)
      * [Console](console)
-       * [Papyrus Code Generator based Transformation](papyrus_code_generator_based_transformation)
+     * [Papyrus Code Generator based Transformation](papyrus_code_generator_based_transformation)
      * [Companion Specifications and Base NodeSet Model](companion_specfications)
        * [Adding a new Companion Specification](new_companion_specs)
        * [Updating Companion Specifications](updating_companion_specs)
