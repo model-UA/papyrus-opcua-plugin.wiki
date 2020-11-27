@@ -60,4 +60,8 @@ As some Elements reference others via their NodeId, in the UML model UML Referen
 
 ## Transform Role Permissions
 
+The transformation of the RolePermissions checks the already existing and linked elements, updates them or delete if not matching any of the entries of the NodeSet. If there are entries missing, new Elements in the UML Model will get created.
+
 ## Transform DataTypeDefinitions 
+
+The transformation of the DataTypeDefinitions checks the already existing and linked elements, updates them or delete if not matching any of the entries of the NodeSet. If there are entries missing, new Elements in the UML Model will get created.
