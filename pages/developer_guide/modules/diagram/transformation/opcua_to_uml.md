@@ -48,7 +48,7 @@ These work essentially like [UATypes](#uatypes), but are parsed afterwards as th
 
 ## References between ReferencesTypes
 
-ReferencesTypes have a special property called "isHierachical"(!sic) which defines if this RefernceType is used to create a hierarchy or not. If this property is set, one element will be declared as the parent of the other and the structure inside the model explorer will be adapted.  Because of this the References between the ReferrenceTypes are transformed first.
+ReferencesTypes have a special property called "isHierarchical" which defines if this RefernceType is used to create a hierarchy or not. If this property is set, one element will be declared as the parent of the other and the structure inside the model explorer will be adapted.  Because of this the References between the ReferrenceTypes are transformed first.
 
 ## Remaining References
 
